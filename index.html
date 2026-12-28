@@ -11,10 +11,10 @@
 </head>
 <body>
 <nav class="topnav" aria-label="Sections">
-  <a href="#experience">Experience</a>
   <a href="#talks">Talks</a>
   <a href="#projects">Projects</a>
   <a href="#research">Research</a>
+  <a href="#experience">Experience</a>
 </nav>
 <main class="page">
 
@@ -22,21 +22,20 @@
     <div class="intro-text">
       <h1 class="name">Sanghamitra Johri</h1>
       <p>
-        I'm an AI Inference Engineer at Armada, where I build and scale real-time computer vision and multimodal
-        inference systems on NVIDIA GPUs. In production, I've scaled vision pipelines from 10 to over 100 concurrent
-        video streams on A100s at twice the throughput, and re-architected object tracking to run entirely on the GPU,
-        cutting host CPU load by 25×.
+        I'm an AI Inference Engineer at Armada, where I make vision and multimodal models run fast on real hardware.
+        I built a hardware-aware router that decides which model, pipeline and GPU should handle each task, and I
+        scale real-time video inference on NVIDIA GPUs.
       </p>
       <p>
-        I hold an M.S. in Electrical &amp; Computer Engineering from the
-        <a href="https://www.washington.edu/" target="_blank" rel="noopener noreferrer">University of Washington, Seattle</a>.
-        My work covers the full path from model to deployment: LLM inference optimization, perception
-        systems for UAVs on edge hardware like NVIDIA Jetson, and most recently, cost-aware recovery for coding agents.
+        My work sits between the model and the machine: benchmarking and serving vision-language models, moving
+        object tracking onto the GPU, and shrinking models to fit edge devices like NVIDIA Jetson. Most recently, I
+        built RecoverIQ, which helps AI coding agents recover from failures at the lowest cost. I hold an M.S. in
+        Electrical &amp; Computer Engineering from the
+        <a href="https://www.washington.edu/" target="_blank" rel="noopener noreferrer">University of Washington, Seattle</a>,
+        and have published on drone search and rescue and on gait analysis.
       </p>
       <p>
-        I focus on where performance is actually lost, such as memory bandwidth, <span class="nowrap">CPU–GPU</span> synchronization and batching,
-        in both cloud and edge environments. I'm always glad to connect with people
-        working on AI systems, inference and multimodal AI.
+        When I'm not working on AI systems, you can find me hiking in the North Cascades, swimming or running.
       </p>
       <p class="links">
         <a href="mailto:johrisanghamitra@gmail.com">Email</a> &nbsp;/&nbsp;
@@ -50,37 +49,6 @@
       <img src="images/profile.jpg" alt="Sanghamitra Johri" onerror="this.parentElement.remove()">
     </div>
   </section>
-
-  <h2 class="heading" id="experience">Experience</h2>
-  <div class="jobs">
-    <div class="job">
-      <div class="job-head"><strong>Armada</strong></div>
-      <div class="job-role">AI Engineer · Bellevue WA · <span class="when">2025 – present</span></div>
-      <ul>
-        <li>Built a hardware-aware system that picks the right model, pipeline and GPU for each task.</li>
-        <li>Built a framework to benchmark vision-language models across vLLM and SGLang.</li>
-        <li>Scaled real-time video inference and moved multi-object tracking onto the GPU.</li>
-      </ul>
-    </div>
-    <div class="job">
-      <div class="job-head"><strong>Hood Tech Vision</strong></div>
-      <div class="job-role">Computer Vision Intern, Systems · Oregon · <span class="when">2023</span></div>
-      <ul>
-        <li>Built a multi-threaded C++ image processing pipeline for real-time, high-resolution video.</li>
-        <li>Designed runtime loading of user-defined C++ filters for flexible deployment.</li>
-        <li>Profiled the pipeline under load to find scheduling bottlenecks and improved detection accuracy.</li>
-      </ul>
-    </div>
-    <div class="job">
-      <div class="job-head"><strong>Newspace Research &amp; Technology</strong></div>
-      <div class="job-role">AI Engineer · Bangalore · <span class="when">2021 – 2022</span></div>
-      <ul>
-        <li>Fine-tuned YOLOv4 object detection models for edge deployment.</li>
-        <li>Tuned hyperparameters and monitored GPU performance on low-power NVIDIA devices.</li>
-        <li>Pruned and quantized models to run efficiently on NVIDIA Jetson TX2.</li>
-      </ul>
-    </div>
-  </div>
 
   <h2 class="heading" id="talks">Talks</h2>
 
@@ -240,6 +208,36 @@
     </div>
   </article>
 
+  <h2 class="heading" id="experience">Experience</h2>
+  <div class="jobs">
+    <div class="job">
+      <div class="job-head"><strong>Armada</strong></div>
+      <div class="job-role">AI Engineer · Bellevue WA · <span class="when">2025 – present</span></div>
+      <ul>
+        <li>Built a hardware-aware system that picks the right model, pipeline and GPU for each task.</li>
+        <li>Built a framework to benchmark vision-language models across vLLM and SGLang.</li>
+        <li>Scaled real-time video inference and moved multi-object tracking onto the GPU.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <div class="job-head"><strong>Hood Tech Vision</strong></div>
+      <div class="job-role">Computer Vision Intern, Systems · Oregon · <span class="when">2023</span></div>
+      <ul>
+        <li>Built a multi-threaded C++ image processing pipeline for real-time, high-resolution video.</li>
+        <li>Designed runtime loading of user-defined C++ filters for flexible deployment.</li>
+        <li>Profiled the pipeline under load to find scheduling bottlenecks and improved detection accuracy.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <div class="job-head"><strong>Newspace Research &amp; Technology</strong></div>
+      <div class="job-role">AI Engineer · Bangalore · <span class="when">2021 – 2022</span></div>
+      <ul>
+        <li>Fine-tuned YOLOv4 object detection models for edge deployment.</li>
+        <li>Tuned hyperparameters and monitored GPU performance on low-power NVIDIA devices.</li>
+        <li>Pruned and quantized models to run efficiently on NVIDIA Jetson TX2.</li>
+      </ul>
+    </div>
+  </div>
 
 </main>
 </body>
