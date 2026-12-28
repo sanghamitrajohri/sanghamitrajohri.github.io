@@ -7,20 +7,14 @@
 <meta name="author" content="Sanghamitra Johri">
 <meta name="description" content="Sanghamitra Johri — AI Engineer working on GPU inference for vision and language models.">
 <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="home.css?v=0976bcff">
 </head>
 <body>
 <nav class="topnav" aria-label="Sections">
-  <details class="menu">
-    <summary aria-label="Menu"><span class="bars"></span></summary>
-    <!-- To add a menu item, add a line here that points to a section's id -->
-    <div class="menu-list">
-      <a href="#talks">Talks</a>
-      <a href="#projects">Projects</a>
-      <a href="#research">Research</a>
-      <a href="#experience">Experience</a>
-    </div>
-  </details>
+  <a href="#talks">Talks</a>
+  <a href="#projects">Projects</a>
+  <a href="#research">Research</a>
+  <a href="#experience">Experience</a>
 </nav>
 <main class="page">
 
@@ -246,15 +240,5 @@
   </div>
 
 </main>
-<script>
-  // Close the menu after picking a section, clicking elsewhere, or pressing Escape.
-  const menu = document.querySelector('.menu');
-  document.addEventListener('click', (e) => {
-    if (e.target.closest('.menu-list a') || !menu.contains(e.target)) menu.open = false;
-  });
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); }
-  });
-</script>
 </body>
 </html>
